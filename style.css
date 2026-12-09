@@ -891,9 +891,12 @@ header {
 
 .comecar-loja {
     display: block;
-    padding: 55px 40px;
-    border: 1px solid #ecd5ef;
-    border-radius: 24px;
+    padding: 55px 34px;
+    margin-left: -34px;
+    margin-right: -34px;
+    border: none;
+    border-radius: 0px;
+    
     background: linear-gradient(
         135deg,
         #fcf4fc 0%,
@@ -1240,7 +1243,7 @@ header {
 
 #como-funciona {
     width: 100%;
-        padding: 55px 40px;
+        padding: 55px 0px;
     background: transparent;
 }
 
@@ -1524,7 +1527,6 @@ header {
 }
 
 
-
 .projeto-card:hover .projeto-card__imagem img {
 
     transform:scale(1.08);
@@ -1534,7 +1536,6 @@ header {
 
 /* OVERLAY DO PORTFÓLIO */
 
-/* OVERLAY DO PORTFÓLIO */
 
 .portfolio-popup {
     position: relative;
@@ -3306,281 +3307,574 @@ animation: selo-respira 3s ease-in-out infinite;
     font-size: 19px;
 }
 
+/* ========================================
+   OUTRAS SOLUÇÕES DIGITAIS
+======================================== */
 
+.solucoes {
+    width: 92%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 45px 0 40px;
+    box-sizing: border-box;
+}
 
+/* CABEÇALHO */
+
+.solucoes__cabecalho {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.solucoes__etiqueta {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 19px;
+    margin-bottom: 12px;
+    border: 1px solid #e7a3ce;
+    border-radius: 50px;
+    background: #fff0f9;
+    color: #c2389a;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.solucoes__titulo {
+    margin: 0 0 12px;
+    color: #48256c;
+    font-family: 'Poppins', sans-serif;
+    padding: 25px 22px 22px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+    text-indent: 0;
+    text-align: left;
+}
+
+.solucoes__titulo span {
+    background: linear-gradient(90deg, #ef399a, #ac38df);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.solucoes__subtitulo {
+    max-width: 720px;
+    margin: 0;
+    color: #70577e;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    padding: 0;
+}
+
+/* GRADE DOS CARDS */
+
+.solucoes__grade {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* CARDS */
+
+.solucoes-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 34px 28px 28px;
+    border: 1px solid #ead8e9;
+    border-radius: 24px;
+    background: #ffffff;
+    box-sizing: border-box;
+    box-shadow: 0 12px 32px rgba(80, 38, 103, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.solucoes-card h3 {
+    margin: 0 0 18px;
+    color: #48256c;
+    font-family: 'Poppins', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.solucoes-card__descricao {
+    min-height: 60px;
+    margin: 0;
+    color: #70577e;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+/* LISTA DE FUNCIONALIDADES */
+
+.solucoes-card__lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0 22px;
+    padding: 16px 0 0;
+    border-top: 1px solid #ead8e9;
+    list-style: none;
+}
+
+.solucoes-card__lista li {
+    position: relative;
+    padding-left: 30px;
+    color: #48256c;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.solucoes-card__lista li::before {
+    content: "✓";
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background: #f9e9f5;
+    color: #c2389a;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* CARD CENTRAL EM DESTAQUE */
+
+.solucoes-card--destaque {
+    background: #48256c;
+    border-color: #df43b2;
+}
+
+.solucoes-card--destaque h3,
+.solucoes-card--destaque .solucoes-card__lista li {
+    color: #ffffff;
+}
+
+.solucoes-card--destaque .solucoes-card__descricao {
+    color: #efdef7;
+}
+
+.solucoes-card--destaque .solucoes-card__lista {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.solucoes-card--destaque .solucoes-card__lista li::before {
+    background: rgba(255, 255, 255, 0.13);
+    color: #ffc4e9;
+}
+
+.solucoes-card__selo {
+    position: absolute;
+    top: -16px;
+    left: 28px;
+    padding: 8px 18px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #ef399a, #ac38df);
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* BOTÕES */
+
+.solucoes-card__botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 52px;
+    margin-top: auto;
+    padding: 14px 12px;
+    border-radius: 50px;
+    background: #48256c;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.solucoes-card--destaque .solucoes-card__botao {
+    background: linear-gradient(90deg, #ef399a, #ac38df);
+}
+
+.solucoes-card__botao:focus-visible {
+    outline: 3px solid #e590c2;
+    outline-offset: 4px;
+}
+
+/* EFEITOS DESKTOP */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .solucoes-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 18px 40px rgba(80, 38, 103, 0.12);
+    }
+
+    .solucoes-card__botao:hover {
+        color: #ffffff;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(190, 57, 157, 0.24);
+    }
+
+}
+
+/* OBSERVAÇÃO FINAL */
+
+.solucoes__observacao {
+    margin: 30px auto 0;
+    color: #70577e;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* ========================================
+   SOLUÇÕES — TABLET
+   MANTÉM OS TRÊS CARDS
+======================================== */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+    .solucoes__grade {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .solucoes-card {
+        padding: 30px 14px 20px;
+        border-radius: 18px;
+    }
+
+    .solucoes-card h3 {
+        font-size: 18px;
+    }
+
+    .solucoes-card__descricao {
+        min-height: 115px;
+        font-size: 12px;
+    }
+
+    .solucoes-card__lista {
+        gap: 12px;
+    }
+
+    .solucoes-card__lista li {
+        padding-left: 24px;
+        font-size: 12px;
+    }
+
+    .solucoes-card__lista li::before {
+        width: 17px;
+        height: 17px;
+        font-size: 10px;
+    }
+
+    .solucoes-card__botao {
+        padding: 12px 8px;
+        font-size: 11px;
+        gap: 5px;
+    }
+
+    .solucoes-card__selo {
+        left: 14px;
+    }
+
+}
+
+/* ========================================
+   SOLUÇÕES — MOBILE
+   UM CARD POR LINHA
+======================================== */
+
+@media (max-width: 767px) {
+
+    .solucoes {
+        padding: 45px 0 35px;
+    }
+
+    .solucoes__cabecalho {
+        margin-bottom: 32px;
+    }
+
+    .solucoes__etiqueta {
+        padding: 8px 14px;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .solucoes__titulo {
+        font-size: 26px;
+    }
+
+    .solucoes__subtitulo {
+        font-size: 14px;
+    }
+
+    .solucoes__grade {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .solucoes-card {
+        width: 100%;
+        padding: 30px 22px 24px;
+    }
+
+    .solucoes-card h3 {
+        font-size: 22px;
+    }
+
+    .solucoes-card__descricao {
+        min-height: 0;
+        font-size: 14px;
+    }
+
+    .solucoes-card__lista {
+        gap: 12px;
+    }
+
+    .solucoes-card__lista li {
+        font-size: 13px;
+    }
+
+    .solucoes-card__botao {
+        min-height: 52px;
+        font-size: 13px;
+    }
+
+    .solucoes__observacao {
+        font-size: 11px;
+    }
+
+}
+
+/* CELULARES MENORES */
+
+@media (max-width: 380px) {
+
+    .solucoes-card {
+        padding: 28px 16px 20px;
+    }
+
+    .solucoes-card__botao {
+        font-size: 12px;
+    }
+
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .solucoes-card,
+    .solucoes-card__botao {
+        transition: none;
+    }
+
+    .solucoes-card:hover,
+    .solucoes-card__botao:hover {
+        transform: none;
+    }
+
+}
+
+/* FIM OUTRAS SOLUÇÕES DIGITAIS */
 /* =========================================================
    RODAPÉ FINAL
 ========================================================= */
 
-.rodape-final {
+footer.rodape-final {
     position: relative;
-    width: 100vw;
+    width: 100%;
     max-width: none;
-    margin-left: calc(50% - 50vw);
-    padding: 30px 20px;
-    overflow: hidden;
-
-    background: #fff8fc;
-    color: #654878;
+    margin: 0;
+    padding: 20px 20px 15px;
+    background: #191025;
+    color: #ffffff;
     text-align: center;
+    box-sizing: border-box;
+    overflow: hidden;
+    border-top: 1px solid rgba(239, 114, 188, 0.25);
 }
 
+/* CONTEÚDO CENTRAL */
 
-/* CONTAINER */
-
-.rodape-final__container {
-    position: relative;
-    z-index: 2;
-
-    min-height: 180px;
-
-    width: min(85%, 1180px);
+.rodape-final__conteudo {
+    width: 100%;
+    max-width: 1120px;
     margin: 0 auto;
-
-    display: grid;
-    grid-template-columns:
-        minmax(220px, 1.2fr)
-        repeat(3, minmax(150px, 0.8fr))
-        minmax(235px, 1fr);
-
-    gap: 8px;
-    align-items: start;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* MARCA */
 
-.rodape-final__marca {
-    padding-right: 28px;
-
-    border-right:
-        1px solid
-        rgba(211, 145, 176, 0.18);
-}
-
-.rodape-final__logo {
-    display: inline-block;
-}
-
-.rodape-final__logo img {
-    display: block;
-
-    width: 200px;
-    max-width: 100%;
-    height: auto;
-
-    object-fit: contain;
-}
-
-.rodape-final__assinatura {
-    margin: 15px 0 18px;
-
-    color: rgba(255, 255, 255, 0.66);
-
+.rodape-final .rodape-final__marca {
+    margin: 0;
+    padding: 0;
+    border: none;
+    color: #ffffff;
     font-family: "Poppins", sans-serif;
-    font-size: 15px;
-    line-height: 1.55;
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.3;
 }
 
-.rodape-final__redes{
-    display:flex;
-    gap:16px;
-}
-
-.rodape-final__rede{
-    width:48px;
-    height:48px;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    border-radius:50%;
-
-    border:1px solid rgba(255,255,255,.10);
-
-    background:rgba(255,255,255,.06);
-
-    color:#D391B0;
-
-    text-decoration:none;
-
-    backdrop-filter:blur(8px);
-
-    transition:.30s ease;
-}
-
-.rodape-final__rede svg{
-    width:22px;
-    height:22px;
-
-    stroke:currentColor;
-    fill:none;
-    stroke-width:2;
-}
-
-.rodape-final__rede:hover{
-    transform:translateY(-5px);
-
-    background:#D391B0;
-
-    color:#fff;
-
-    box-shadow:
-        0 10px 25px rgba(211,145,176,.35);
-}
-
-/* COLUNAS */
-
-.rodape-final__coluna {
-    padding-left: 8px;
-}
-
-.rodape-final__coluna h3 {
-    position: relative;
-
-    margin: 0 0 22px;
-
+.rodape-final__marca span {
     color: #ef72bc;
+}
 
+/* SLOGAN */
+
+.rodape-final__slogan {
+    margin: 5px 0 12px;
+    color: #dfcce6;
     font-family: "Poppins", sans-serif;
     font-size: 13px;
-    font-weight: 600;
-    text-transform: uppercase;
+    line-height: 1.5;
 }
 
-.rodape-final__coluna h3::after {
-    content: "";
+/* REDES SOCIAIS */
 
-    position: absolute;
-    left: 0;
-    bottom: -9px;
-
-    width: 30px;
-    height: 2px;
-
-    border-radius: 20px;
-    background: #ef72bc;
-}
-
-.rodape-final__coluna nav {
-    display: grid;
-    gap: 11px;
-}
-
-.rodape-final__coluna a {
-    position: relative;
-
-    color: rgba(255, 255, 255, 0.78);
-
-    font-family: "Poppins", sans-serif;
-    font-size: 12px;
-    line-height: 1.45;
-    text-decoration: none;
-
-    transition:
-        color 0.25s ease,
-        transform 0.25s ease;
-}
-
-.rodape-final__coluna nav a {
-    padding-left: 14px;
-}
-
-.rodape-final__coluna nav a::before {
-    content: "›";
-
-    position: absolute;
-    left: 0;
-
-    color: #ef72bc;
-}
-
-.rodape-final__coluna a:hover {
-    color: #ffffff;
-    transform: translateX(3px);
-}
-
-/* CONTATO */
-
-.rodape-final__contato {
+.rodape-final__redes {
     display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.rodape-final__contato h3 {
-    margin-bottom: 15px;
-}
-
-.rodape-final__contato a {
-    display: flex;
+    justify-content: center;
     align-items: center;
-    gap: 10px;
-
-    word-break: break-word;
+    gap: 14px;
+    margin: 0 0 12px;
 }
 
-.rodape-final__contato span {
-    color: #ef72bc;
-    font-size: 18px;
-}
-
-/* BASE */
-
-.rodape-final__base {
-    width: min(85%, 1240px);
-    margin: 16px auto 8px;
-
+.rodape-final__redes a {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15px;
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(239, 114, 188, 0.3);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    color: #ef72bc;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.25s ease;
 }
 
-.rodape-final__base-linha {
-    flex: 1;
+.rodape-final__redes a:hover {
+    background: #c2389a;
+    border-color: #c2389a;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.rodape-final__redes a:focus-visible {
+    outline: 2px solid #ef72bc;
+    outline-offset: 4px;
+}
+
+/* LINHA DIVISÓRIA */
+
+.rodape-final__linha {
+    width: 100%;
     height: 1px;
-
-    background:
-        linear-gradient(
-            90deg,
-            transparent,
-            rgba(239, 63, 169, 0.86)
-        );
+    margin: 0 0 10px;
+    background: rgba(255, 255, 255, 0.12);
 }
 
-.rodape-final__base-linha:last-child {
-    background:
-        linear-gradient(
-            90deg,
-            rgba(239, 63, 169, 0.86),
-            transparent
-        );
-}
+/* DIREITOS RESERVADOS */
 
-.rodape-final__base-coracao {
-    color: #ff67c2;
-
-    font-size: 39px;
-    line-height: 1;
-
-    filter:
-        drop-shadow(0 0 10px rgba(255, 77, 190, 0.75));
-}
-
-.rodape-final__copyright {
+.rodape-final .rodape-final__copyright {
     margin: 0;
-    color: #654878;
+    padding: 0;
+    color: #d2c1dc;
     font-family: "Poppins", sans-serif;
-    font-size: 12px;
+    font-size: 11px;
+    line-height: 1.7;
     text-align: center;
 }
 
-.rodape-final__copyright strong {
-    color: #f16ab5;
-    font-weight: 600;
+.rodape-final__assinatura {
+    margin: 5px 0 0;
+    color: #d2c1dc;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
 }
 
+.rodape-final__assinatura span {
+    color: #ef72bc;
+}
+
+/* RESPONSIVIDADE DO NOVO RODAPÉ */
+
+@media (max-width: 767px) {
+
+    footer.rodape-final {
+        padding: 18px 15px 12px;
+    }
+
+    .rodape-final .rodape-final__marca {
+        font-size: 23px;
+    }
+
+    .rodape-final__slogan {
+        font-size: 12px;
+        margin-bottom: 16px;
+    }
+
+    .rodape-final__redes {
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .rodape-final .rodape-final__copyright {
+        font-size: 10px;
+    }
+
+    .rodape-final__assinatura {
+        font-size: 10px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rodape-final__redes a {
+        transition: none;
+    }
+
+    .rodape-final__redes a:hover {
+        transform: none;
+    }
+
+}
 /* =========================================================
    RESPONSIVIDADE — SOBRE E RODAPÉ
 ========================================================= */
@@ -4933,164 +5227,93 @@ img {
 }
 
 
-
 /* ========================================
-   BOTÃO PREMIUM DO WHATSAPP
+   BOTÃO FLUTUANTE DO WHATSAPP
 ======================================== */
 
-.whatsapp-float {
+.whatsapp-float,
+.whatsapp-float.is-collapsed {
     position: fixed;
     right: 24px;
     bottom: 24px;
     z-index: 9999;
 
-    width: 230px;
-    height: 56px;
-    padding: 0 20px;
+    width: 64px;
+    min-width: 64px;
+    max-width: 64px;
+    height: 64px;
+    padding: 0;
 
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 14px;
+    gap: 0;
 
-    overflow: hidden;
-    border-radius: 18px;
+    border: none;
+    border-radius: 50%;
 
     color: #ffffff;
-    background: linear-gradient(135deg, #e934aa, #b832dc);
-    box-shadow:
-        0 12px 30px rgba(12, 4, 32, 0.30),
-        0 0 0 5px rgba(232, 60, 169, 0.10);
+    background: #25D366;
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 
     text-decoration: none;
 
     transition:
-    width 0.45s ease,
-    padding 0.45s ease,
-    gap 0.45s ease,
-    border-radius 0.45s ease,
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-
-        opacity: 0;
-transform: translateX(70px);
-animation: whatsapp-slide-in 0.8s ease forwards;
-}
-
-@keyframes whatsapp-slide-in {
-    from {
-        opacity: 0;
-        transform: translateX(70px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
 .whatsapp-float svg {
     display: block;
-    width: 29px;
-    height: 29px;
-    flex: 0 0 29px;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
 }
 
-.whatsapp-text {
-    display: inline-block;
-    max-width: 180px;
-
-    color: #ffffff;
-    font-size: 15px;
-    font-weight: 700;
-    line-height: 1;
-    white-space: nowrap;
-
-    opacity: 1;
-    overflow: hidden;
-
-    transition:
-        max-width 0.4s ease,
-        opacity 0.2s ease;
-}
-
-/* Estado recolhido */
-.whatsapp-float.is-collapsed {
-    width: 58px;
-    min-width: 58px;
-    max-width: 58px;
-    padding: 0;
-    gap: 0;
-    border-radius: 50%;
-}
-
-.whatsapp-float.is-collapsed .whatsapp-text {
-    max-width: 0;
-    opacity: 0;
-}
-
-/* Abre novamente ao passar o mouse */
-.whatsapp-float.is-collapsed:hover,
-.whatsapp-float.is-collapsed:focus-visible {
-    width: 230px;
-    max-width: 230px;
-    padding: 0 20px;
-    gap: 14px;
-    border-radius: 18px;
-}
-
-.whatsapp-float.is-collapsed:hover .whatsapp-text,
-.whatsapp-float.is-collapsed:focus-visible .whatsapp-text {
-    max-width: 180px;
-    opacity: 1;
+.whatsapp-float .whatsapp-text {
+    display: none;
 }
 
 .whatsapp-float:hover {
-    transform: translateY(-4px);
-    box-shadow:
-        0 16px 36px rgba(12, 4, 32, 0.38),
-        0 0 0 7px rgba(232, 60, 169, 0.13);
+    background: #20BF5B;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.20);
 }
 
 .whatsapp-float:focus-visible {
-    outline: 3px solid #d391b0;
+    outline: 3px solid #25D366;
     outline-offset: 4px;
 }
 
-/* Celular: permanece somente como bolinha */
+/* Celular */
 @media (max-width: 600px) {
     .whatsapp-float,
-    .whatsapp-float.is-collapsed,
-    .whatsapp-float.is-collapsed:hover,
-    .whatsapp-float.is-collapsed:focus-visible {
+    .whatsapp-float.is-collapsed {
         right: 16px;
         bottom: 16px;
 
-        width: 54px;
-        min-width: 54px;
-        max-width: 54px;
-        height: 54px;
-        padding: 0;
-        gap: 0;
-
-        border-radius: 50%;
+        width: 56px;
+        min-width: 56px;
+        max-width: 56px;
+        height: 56px;
     }
 
     .whatsapp-float svg {
-        width: 27px;
-        height: 27px;
-        flex-basis: 27px;
-    }
-
-    .whatsapp-text {
-        display: none;
+        width: 30px;
+        height: 30px;
+        flex-basis: 30px;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .whatsapp-float,
-    .whatsapp-text {
+    .whatsapp-float {
         transition: none;
+    }
+
+    .whatsapp-float:hover {
+        transform: none;
     }
 }
 
@@ -5450,6 +5673,196 @@ animation: whatsapp-slide-in 0.8s ease forwards;
     color: #BA6E8F;
 }
 
+/* ========================================
+   BENEFÍCIOS — STICKY SCROLL DESKTOP
+======================================== */
+
+.publico__numero {
+    display: none;
+}
+
+@media (min-width: 1101px) and (hover: hover) and (pointer: fine) {
+
+        html,
+    body {
+        overflow-x: clip;
+        overflow-y: visible;
+    }
+
+    .area-clara {
+        overflow: clip;
+    }
+
+    .content-container {
+        overflow: visible;
+    }
+
+    #publico {
+        position: relative;
+        height: 280vh;
+        padding: 0;
+        overflow: visible;
+        margin-bottom: 40px;
+    }
+
+    #publico .publico__container {
+        position: sticky;
+        top: 100px;
+        height: calc(100vh - 200px);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+    }
+
+    #publico .publico__cabecalho {
+        position: relative;
+        top: auto;
+        margin: 0;
+        gap: 20px;
+        opacity: 1;
+        transform: none;
+    }
+
+    #publico .publico__titulo {
+        font-size: clamp(38px, 4vw, 64px);
+        line-height: 1.12;
+        letter-spacing: -2px;
+    }
+
+    #publico .publico__descricao {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    #publico .publico__numero {
+        display: block;
+        font-size: clamp(100px, 12vw, 180px);
+        font-weight: 700;
+        line-height: 1;
+        letter-spacing: -8px;
+        background: linear-gradient(135deg, #ef3c97, #a83fda);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    #publico .publico__grid {
+        position: relative;
+        display: block;
+        height: 100%;
+        overflow: hidden;
+        mask-image: linear-gradient(
+            to bottom,
+            transparent 0%,
+            black 8%,
+            black 85%,
+            transparent 100%
+        );
+    }
 
 
+    #publico .publico-card {
+        position: absolute;
+        top: 20%;
+        left: 0;
+        width: 100%;
+        min-height: 0;
+        padding: 35px 0 20px;
+        justify-content: center;
+        background: transparent;
+        border: 0;
+        border-top: 1px solid #e9a9cf;
+        border-radius: 0;
+        box-shadow: none;
+        opacity: var(--scroll-opacity, 0);
+        transform: translateY(
+            calc(-50% + var(--scroll-y, 0px))
+        );
+        transition: none;
+        will-change: transform, opacity;
+    }
+
+    #publico .publico-card:hover {
+        box-shadow: none;
+    }
+
+    #publico .publico-card__imagem {
+        display: none;
+    }
+
+    #publico .publico-card__titulo {
+        font-size: clamp(26px, 2.6vw, 42px);
+        line-height: 1.2;
+        margin-bottom: 16px;
+    }
+
+    #publico .publico-card__texto {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+}
+
+/* ========================================
+   FUNCIONALIDADES DA LOJA — EXPANDIR MOBILE
+======================================== */
+
+/* Oculta o botão no desktop e tablet */
+
+.servicos__expandir {
+    display: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    /* Oculta os itens a partir do sétimo */
+
+    .servicos__lista:not(.is-expanded)
+    > .servicos__item:nth-child(n+7) {
+        display: none;
+    }
+
+    /* Botão de expansão */
+
+    .servicos__expandir {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+        max-width: 340px;
+        min-height: 48px;
+        margin: 24px auto 0;
+        padding: 12px 18px;
+        background: #fff5fc;
+        border: 1px solid #dba0d3;
+        border-radius: 30px;
+        color: #9146ad;
+        font-family: 'Poppins', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        text-align: center;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+
+    .servicos__expandir i {
+        font-size: 14px;
+        transition: transform 0.3s ease;
+    }
+
+    .servicos__expandir[aria-expanded="true"] i {
+        transform: rotate(180deg);
+    }
+
+    .servicos__expandir:focus-visible {
+        outline: 2px solid #9146ad;
+        outline-offset: 3px;
+    }
+
+}
+
+/* FIM FUNCIONALIDADES DA LOJA — MOBILE */
 
