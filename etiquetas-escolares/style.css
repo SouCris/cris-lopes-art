@@ -82,72 +82,14 @@ a {
 .header__brand {
   display: flex;
   align-items: center;
-  gap: 8px;
-}
-
-.header__monogram {
-  position: relative;
-  display: block;
-
-  width: 44px;
-  height: 44px;
-
   flex-shrink: 0;
-
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1;
 }
 
-.header__letter-c,
-.header__letter-l {
-  position: absolute;
+.header__logo {
   display: block;
-  font-weight: 400;
-}
-
-.header__letter-c {
-  top: 0;
-  left: 0;
-
-  color: #5d3c64;
-  font-size: 2.7rem;
-}
-
-.header__letter-l {
-  top: 18px;
-  left: 14px;
-
-  color: #d391b0;
-  font-size: 2.3rem;
-}
-
-.header__brand-text {
-  display: flex;
-  flex-direction: column;
-}
-
-.header__brand-text strong {
-  display: block;
-
-  font-family: "Poppins", sans-serif;
-  font-size: 1.05rem;
-  font-weight: 600;
-
-  color: #22112d;
-}
-
-.header__brand-text small {
-  display: block;
-
-  margin-top: 2px;
-
-  font-family: "Poppins", sans-serif;
-  font-size: .59rem;
-  font-weight: 500;
-  letter-spacing: .11em;
-  text-transform: uppercase;
-
-  color: #6f5675;
+  width: 210px;
+  height: auto;
+  object-fit: contain;
 }
 
 .header__nav {
@@ -387,35 +329,9 @@ a {
     gap: 10px;
   }
 
-  .header__brand {
-    gap: 5px;
-  }
+  
 
-  .header__monogram {
-    width: 42px;
-    height: 44px;
-  }
 
-  .header__letter-c {
-    top: 2px;
-    left: 0;
-    font-size: 2.35rem;
-  }
-
-  .header__letter-l {
-    top: 14px;
-    left: 18px;
-    font-size: 2rem;
-  }
-
-  .header__brand-text strong {
-    font-size: 0.92rem;
-    white-space: nowrap;
-  }
-
-  .header__brand-text small {
-    display: none;
-  }
 
   .header__nav {
     display: none;
@@ -3470,76 +3386,14 @@ a {
 .site-footer__logo {
   display: inline-flex;
   align-items: center;
-
-  gap: 7px;
-
-  color: #ffffff;
   text-decoration: none;
 }
 
-.site-footer__monogram {
-  position: relative;
-
-  width: 48px;
-  height: 52px;
-
-  flex-shrink: 0;
-}
-
-.site-footer__letter-c,
-.site-footer__letter-l {
-  position: absolute;
-
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 400;
-  line-height: 1;
-}
-
-.site-footer__letter-c {
-  top: 0;
-  left: 0;
-
-  color: #f8f4f9;
-
-  font-size: 3rem;
-}
-
-.site-footer__letter-l {
-  top: 18px;
-  left: 19px;
-
-  color: #d391b0;
-
-  font-size: 2.6rem;
-}
-
-.site-footer__brand-text {
-  display: flex;
-  flex-direction: column;
-}
-
-.site-footer__brand-text strong {
-  color: #ffffff;
-
-  font-family: "Poppins", sans-serif;
-  font-size: 1rem;
-  font-weight: 500;
-
-  white-space: nowrap;
-}
-
-.site-footer__brand-text small {
-  margin-top: 2px;
-
-  color: rgba(255, 255, 255, 0.58);
-
-  font-family: "Poppins", sans-serif;
-  font-size: 0.47rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-
-  white-space: nowrap;
+.site-footer__logo img {
+  display: block;
+  width: 180px;
+  height: auto;
+  object-fit: contain;
 }
 
 .site-footer__brand p {
